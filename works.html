@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works | John</title>
+  <link rel="stylesheet" href="works.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">John</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="works.html" class="active">Works</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <main class="works-section">
+    <h1>Work</h1>
+
+    <div class="work-item">
+      <img src="https://via.placeholder.com/300x200" alt="Dashboard Design">
+      <div class="work-text">
+        <h2>Designing Dashboards</h2>
+        <div class="work-meta">
+          <span class="year">2020</span>
+          <span class="category">Dashboard</span>
+        </div>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <img src="https://via.placeholder.com/300x200" alt="Vibrant Portraits">
+      <div class="work-text">
+        <h2>Vibrant Portraits of 2020</h2>
+        <div class="work-meta">
+          <span class="year">2018</span>
+          <span class="category">Illustration</span>
+        </div>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <img src="https://via.placeholder.com/300x200" alt="Malayalam Type">
+      <div class="work-text">
+        <h2>36 Days of Malayalam Type</h2>
+        <div class="work-meta">
+          <span class="year">2018</span>
+          <span class="category">Typography</span>
+        </div>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <img src="https://via.placeholder.com/300x200" alt="Components UI">
+      <div class="work-text">
+        <h2>Components</h2>
+        <div class="work-meta">
+          <span class="year">2018</span>
+          <span class="category">Components, Design</span>
+        </div>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 John Doe. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>

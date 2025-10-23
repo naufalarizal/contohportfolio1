@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | John</title>
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">John</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="works.html">Works</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <section class="blog-section">
+    <h1>Blog</h1>
+
+    <div class="blog-list">
+      <div class="blog-item">
+        <h2>Designing Dashboards</h2>
+        <p class="meta">2025 • UI Design</p>
+        <p class="excerpt">A step-by-step process on how to create beautiful and functional dashboards that enhance user experience and data readability.</p>
+      </div>
+
+      <div class="blog-item">
+        <h2>Typography Matters</h2>
+        <p class="meta">2024 • UX Design</p>
+        <p class="excerpt">Understanding typography principles can significantly improve your designs and create better readability for users.</p>
+      </div>
+
+      <div class="blog-item">
+        <h2>Building for Accessibility</h2>
+        <p class="meta">2024 • Frontend</p>
+        <p class="excerpt">Designing for accessibility ensures that your product can be used by everyone, regardless of their abilities or limitations.</p>
+      </div>
+
+      <div class="blog-item">
+        <h2>From Concept to Code</h2>
+        <p class="meta">2023 • Web Development</p>
+        <p class="excerpt">Translating design ideas into code efficiently and beautifully is the essence of a great front-end developer.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 John Doe. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
